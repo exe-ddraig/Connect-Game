@@ -20,6 +20,18 @@ I built it as a personal project while studying BSCS at FAST, and I learned SDL2
 
 ---
 
+## Screenshots
+
+| Main Menu | Active Match |
+| :---: | :---: |
+| ![Main Menu](screenshots/main-menu.png) | ![Active Match](screenshots/gameplay.png) |
+
+| Victory Screen | Coin Color Settings |
+| :---: | :---: |
+| ![Victory Screen](screenshots/victory.png) | ![Coin Color Settings](screenshots/settings.png) |
+
+---
+
 ## ✨ Features
 
 | Feature | Details |
